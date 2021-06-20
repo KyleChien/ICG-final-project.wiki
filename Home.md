@@ -43,16 +43,34 @@ tags: CAE
 ![](https://i.imgur.com/TsKzhym.png)
 
 ## UI
+- The UI is designed similar to the class' lab. Note that the tutorial is kept on the bottom left so the player will not get confused while playing.
+- A `GIVE UP` button is added so the player can exit the game at any time.
 ![](https://i.imgur.com/K2e34kp.png)
 
-
 ## Scenes
+To fulfill the completeness of the game, several scenes are created according to different circumstances.
+![](https://i.imgur.com/Is7TIE1.png)
+
+1. Starting Scene
 ![](https://i.imgur.com/9MIgH7Q.jpg)
+Make the player be ready to be aMAZEd (i.e. to start the game).
+
+2. Success Scene
 ![](https://i.imgur.com/fytvc5L.jpg)
+Played when the player escapes the maze successfully.
+A replay button is provided so the player can reaMAZE.
+
+3. Give Up Scene
 ![](https://i.imgur.com/39XK4On.png)
+Played when the player `GIVE UP`.
+
+4. Dead Scene
 ![](https://i.imgur.com/v8a9wMl.png)
+Played when the player is killed by the MONSTER.
 
 ## works division
+**簡子堯:** automatic maze generator, 3D model
+**羅昱恆:** UI
 
 ## gameplay video
 
