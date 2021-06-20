@@ -57,10 +57,8 @@ Make the player be ready to be aMAZEd (i.e. to start the game).
 
 2. Success Scene
 ![](https://i.imgur.com/fytvc5L.jpg)
-
-Played when the player escapes the maze successfully.
-
-A replay button is provided so the player can reaMAZE.
+  - Played when the player escapes the maze successfully.
+  - A replay button is provided so the player can reaMAZE.
 
 3. Give Up Scene
 ![](https://i.imgur.com/39XK4On.png)
