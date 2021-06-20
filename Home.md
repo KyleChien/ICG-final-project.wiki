@@ -57,7 +57,9 @@ Make the player be ready to be aMAZEd (i.e. to start the game).
 
 2. Success Scene
 ![](https://i.imgur.com/fytvc5L.jpg)
+
 Played when the player escapes the maze successfully.
+
 A replay button is provided so the player can reaMAZE.
 
 3. Give Up Scene
@@ -69,7 +71,9 @@ Played when the player `GIVE UP`.
 Played when the player is killed by the MONSTER.
 
 ## works division
+
 **簡子堯:** automatic maze generator, 3D model
+
 **羅昱恆:** UI
 
 ## gameplay video
