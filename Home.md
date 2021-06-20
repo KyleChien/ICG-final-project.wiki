@@ -75,4 +75,4 @@ Played when the player is killed by the MONSTER.
 **羅昱恆:** UI
 
 ## gameplay video
-
+[![https://youtu.be/u_Ok0-m_nYU](https://img.youtube.com/vi/u_Ok0-m_nYU/0.jpg)](https://www.youtube.com/watch?v=u_Ok0-m_nYU)
